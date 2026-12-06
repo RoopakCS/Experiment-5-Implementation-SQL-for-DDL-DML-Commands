@@ -54,8 +54,6 @@ To write and execute SQL commands to implement DDL (Data Definition Language) an
 ## Program
 File: [`ddl_dml.sql`](ddl_dml.sql)
 
-> Note: Added `ALTER TABLE STUDENT_DETAILS DROP CHECK chk_phone;` before dropping the `Phone` column so MySQL 8+ does not fail with error 3959.
-
 ```sql
 -- DDL Commands (Database: COLLEGE)
 CREATE DATABASE COLLEGE;
